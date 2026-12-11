@@ -1,0 +1,106 @@
+# Lucas Akira Uehara — Full Profile
+
+Lucas Akira Uehara, also known as KsAkira10, is a Staff Platform Engineer — Internal Developer Platform (IDP) — at Vivo (Telefônica Brasil), based in São Paulo, Brazil.
+
+- Website: https://ksakira10.github.io/
+- LinkedIn: https://br.linkedin.com/in/lucasakirauehara
+- GitHub: https://github.com/KsAkira10
+- Email: akirauehara@hotmail.com
+- Location: São Paulo, Brazil
+- Languages: Portuguese (native), English (basic to intermediate)
+
+## Summary
+
+Lucas Akira Uehara is a Staff Platform Engineer working on an Internal Developer Platform (IDP). He works in a horizontal platform team, also described as an enabling team, as the only software engineer alongside several UX/UI designers, focused on end-to-end (e2e) journey experience.
+
+His work is to connect solutions between teams and to create and enable global, reusable capabilities on the internal developer platform, so that product teams can use them without rebuilding them from scratch. He develops the frontend, backend and database for those capabilities. He is not a single-stack specialist; he is a platform generalist.
+
+Examples of capabilities he enabled:
+- Web Push notifications: other product teams can use this capability to send notifications.
+- Surveys: other product teams can create surveys to validate their products.
+- OAuth: all product teams use authentication and authorization in their products through this capability.
+
+He participates in alignment meetings and works inside product teams to ensure each enabled capability is adopted and used correctly.
+
+He uses AI as a development tool to accelerate prototyping, development, testing and review of platform capabilities, with a focus on continuously improving developer experience.
+
+His leadership approach is based on three pillars: technical architecture and standards, people development through mentorship, and product strategy — translating business requirements into clear technical specifications.
+
+## Skills
+
+Platform Engineering, Internal Developer Platform (IDP), Developer Experience, AI-assisted development, Angular, React, Vue.js, TypeScript, JavaScript, Next.js, backend development, databases, micro frontends, single-spa, OAuth, Web Push, Strapi / headless CMS, design systems, architecture, mentorship.
+
+## Experience
+
+### Staff Platform Engineer — Vivo (Telefônica Brasil)
+August 2023 — present
+
+- Works in a horizontal platform team, as the only software engineer alongside UX/UI designers, focused on end-to-end journey experience.
+- Connects solutions between teams and creates and enables global reusable capabilities on the internal developer platform (IDP), including backend and database, so product teams can use them without rebuilding them.
+- Enabled Web Push notification capability, used by other product teams to send notifications.
+- Released a survey capability, so other product teams can create surveys to validate their products.
+- Enabled OAuth, so all product teams use authentication and authorization in their products.
+- Participates in alignment meetings and supports product teams to guarantee correct adoption of each enabled capability.
+- Uses AI as a development tool to accelerate prototyping, development, testing and review of platform capabilities, focused on continuously improving developer experience.
+
+### Senior Lead Software Engineer — Lojas Riachuelo S/A
+August 2019 — August 2023
+
+- Worked on the new-products team for digital/physical retail.
+- Developed Rchlo+, a product combining digital and physical experience for clothing customization.
+- Developed SouRchlover during the pandemic, a commissioned-sales portal to help store sellers and people maintain their income.
+- Developed and maintained the interactive mirror, a product using augmented reality and store catalog integration inside concept-store fitting rooms.
+- Participated in the team that developed the Rchlo marketplace.
+- Was the focal point for implementing analytics tag standards across all digital products developed with his team.
+- Mentored a group of 20 interns, all of whom were hired as junior engineers.
+- Created and maintained a Frontend community.
+- Maintained the e-Store product and created new features for in-store teams, and maintained new features for the Rchlo e-commerce.
+
+### Senior Front-end Engineer — Neon
+March 2019 — August 2019
+
+- Participated in the Frontend horizontal team.
+- Worked on the team responsible for the marketing portal and communication.
+- Migrated the HubSpot blog to an internal solution based on the Frontend architectural model created by the horizontal team.
+- Participated in planning rituals and production deployments.
+
+### Front-end Engineer — Serasa Experian
+May 2018 — March 2019
+
+- Worked on the team developing new products for small and medium businesses (PME).
+- Developed and maintained products focused on PME, such as integration with services for contracting credit lines, and score focused on data so creditors could assess customer history.
+- Participated in planning rituals and production deployments, including restricted times and days.
+
+### IT Consultant — Iteris Consultoria e Software
+July 2016 — May 2018
+
+Worked as an IT consultant for several financial-sector clients:
+- Rede: part of the development team focused on sales-flow statements for card machines; developed and maintained credit-card transaction statements on the client portal.
+- Itaú: part of the team responsible for digital communication channels; developed and maintained the Internet Banking portal and digital communication area.
+- Easynvest: part of the team responsible for the client area and investment acquisition; developed charts, dashboards and the investment-fund acquisition flow.
+
+### Programmer — Nextt Serviços em Informática
+October 2014 — May 2016
+
+- Developed and maintained software for integration with e-commerce services (physical and digital stock, delivery management and invoice control).
+- Second-level support and support for strategic clients.
+- Implementation and monitoring of systems for strategic clients.
+
+## Open source
+
+Lucas Akira Uehara contributes to open-source projects used by thousands of developers:
+
+- ajv: fix for Regular Expression Denial of Service (ReDoS), CVE-2025-69873, in the `pattern` keyword with `$data`. Pull requests https://github.com/ajv-validator/ajv/pull/2585 and https://github.com/ajv-validator/ajv/pull/2586
+- DefinitelyTyped: type definitions for `@types/gtag.js` and `@types/react-google-recaptcha-enterprise`.
+- nestjs-schematics and fork-ts-checker-webpack-plugin: fixes and dependency / CVE updates.
+
+## Education
+
+Bachelor's degree in Information Systems, Anhanguera Educacional, 2010–2014.
+Course: iOS Development.
+
+## Contact
+
+- LinkedIn: https://br.linkedin.com/in/lucasakirauehara
+- Email: akirauehara@hotmail.com
+- Website: https://ksakira10.github.io/

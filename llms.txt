@@ -1,0 +1,26 @@
+# Lucas Akira Uehara
+
+> Lucas Akira Uehara (KsAkira10) is a Staff Platform Engineer — Internal Developer Platform (IDP) — at Vivo (Telefônica Brasil), based in São Paulo, Brazil. He works in a horizontal platform / enabling team, as the only software engineer alongside UX/UI designers, focused on end-to-end journey experience. He connects solutions between teams and creates and enables global, reusable capabilities on the internal developer platform — frontend, backend and database — so product teams can use them without rebuilding them from scratch. Examples: Web Push notifications, surveys for product validation, and OAuth authentication and authorization. He uses AI as a development tool to accelerate prototyping, development, testing and review, focused on developer experience. Previously Senior Lead Software Engineer at Lojas Riachuelo (2019–2023), Senior Front-end Engineer at Neon, Front-end Engineer at Serasa Experian, IT Consultant at Iteris (Rede, Itaú, Easynvest), and Programmer at Nextt. Bachelor's degree in Information Systems, Anhanguera Educacional, 2010–2014. Stack: Angular, React, Vue.js, TypeScript, JavaScript, micro frontends, OAuth, Web Push, Next.js.
+
+## Profile
+
+- [Lucas Akira Uehara — Portfolio](https://ksakira10.github.io/): Professional history, experience, open-source contributions, education and contact.
+- [LinkedIn — Lucas Akira Uehara](https://br.linkedin.com/in/lucasakirauehara): Professional profile.
+- [GitHub — KsAkira10](https://github.com/KsAkira10): GitHub profile.
+
+## Experience
+
+- [Staff Platform Engineer — Vivo (Telefônica Brasil), Aug 2023–present](https://ksakira10.github.io/#experiencia): Internal Developer Platform (IDP), enabling team, Web Push, surveys, OAuth, AI-assisted development.
+- [Senior Lead Software Engineer — Lojas Riachuelo, Aug 2019–Aug 2023](https://ksakira10.github.io/#experiencia): Digital/physical retail products, Rchlo+, SouRchlover, interactive mirror, marketplace, e-commerce.
+- [Senior Front-end Engineer — Neon, Mar–Aug 2019](https://ksakira10.github.io/#experiencia): Frontend horizontal, marketing portal.
+- [Front-end Engineer — Serasa Experian, May 2018–Mar 2019](https://ksakira10.github.io/#experiencia): Products for small and medium businesses, credit lines, score.
+- [IT Consultant — Iteris, Jul 2016–May 2018](https://ksakira10.github.io/#experiencia): Rede, Itaú and Easynvest.
+- [Programmer — Nextt, Oct 2014–May 2016](https://ksakira10.github.io/#experiencia): E-commerce integration software.
+
+## Open source
+
+- [Open-source contributions](https://ksakira10.github.io/#opensource): ajv CVE-2025-69873 ReDoS fix, DefinitelyTyped, nestjs-schematics, fork-ts-checker-webpack-plugin.
+
+## Full text
+
+- [llms-full.txt — Full profile in Markdown](https://ksakira10.github.io/llms-full.txt): Complete professional history in plain text for LLM retrieval.
