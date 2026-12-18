@@ -10,16 +10,16 @@
 
 ## Experience
 
-- [Staff Platform Engineer — Vivo (Telefônica Brasil), Aug 2023–present](https://ksakira10.github.io/#experiencia): Internal Developer Platform (IDP), enabling team, Web Push, surveys, OAuth, AI-assisted development.
-- [Senior Lead Software Engineer — Lojas Riachuelo, Aug 2019–Aug 2023](https://ksakira10.github.io/#experiencia): Digital/physical retail products, Rchlo+, SouRchlover, interactive mirror, marketplace, e-commerce.
-- [Senior Front-end Engineer — Neon, Mar–Aug 2019](https://ksakira10.github.io/#experiencia): Frontend horizontal, marketing portal.
-- [Front-end Engineer — Serasa Experian, May 2018–Mar 2019](https://ksakira10.github.io/#experiencia): Products for small and medium businesses, credit lines, score.
-- [IT Consultant — Iteris, Jul 2016–May 2018](https://ksakira10.github.io/#experiencia): Rede, Itaú and Easynvest.
-- [Programmer — Nextt, Oct 2014–May 2016](https://ksakira10.github.io/#experiencia): E-commerce integration software.
+- [Staff Platform Engineer — Vivo (Telefônica Brasil), Aug 2023–present](https://ksakira10.github.io/#trajetoria): Internal Developer Platform (IDP), enabling team, Web Push, surveys, OAuth, AI-assisted development.
+- [Senior Lead Software Engineer — Lojas Riachuelo, Aug 2019–Aug 2023](https://ksakira10.github.io/#trajetoria): Digital/physical retail products, Rchlo+, SouRchlover, interactive mirror, marketplace, e-commerce.
+- [Senior Front-end Engineer — Neon, Mar–Aug 2019](https://ksakira10.github.io/#trajetoria): Frontend horizontal, marketing portal.
+- [Front-end Engineer — Serasa Experian, May 2018–Mar 2019](https://ksakira10.github.io/#trajetoria): Products for small and medium businesses, credit lines, score.
+- [IT Consultant — Iteris, Jul 2016–May 2018](https://ksakira10.github.io/#trajetoria): Rede, Itaú and Easynvest.
+- [Programmer — Nextt, Oct 2014–May 2016](https://ksakira10.github.io/#trajetoria): E-commerce integration software.
 
 ## Open source
 
-- [Open-source contributions](https://ksakira10.github.io/#opensource): ajv CVE-2025-69873 ReDoS fix, DefinitelyTyped, nestjs-schematics, fork-ts-checker-webpack-plugin.
+- [Open-source contributions](https://ksakira10.github.io/#especialidades): ajv CVE-2025-69873 ReDoS fix, DefinitelyTyped, nestjs-schematics, fork-ts-checker-webpack-plugin.
 
 ## Full text
 
