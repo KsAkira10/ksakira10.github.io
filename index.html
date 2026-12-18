@@ -157,7 +157,7 @@
   </div>
 </footer>
 <div class="ak-container" style="padding-block:var(--space-3)"><span class="ak-badge" id="visitCount" aria-label="Visitas">👀 …</span></div>
-<script>window.goatcounter={};window.addEventListener("load",function(){var t=setInterval(function(){if(window.goatcounter.visit_count){clearInterval(t);window.goatcounter.visit_count({append:"#visitCount",type:"html",no_branding:true,attr:{}});}},300);setTimeout(function(){clearInterval(t)},8000);});</script>
+<script>fetch("https://yukas.goatcounter.com/counter/TOTAL.json").then(r=>r.json()).then(d=>{document.getElementById("visitCount").textContent="👀 "+d.count+" visitas";}).catch(()=>{});</script>
 
 <script>
 // i18n do site institucional — pt-BR (principal) + en
