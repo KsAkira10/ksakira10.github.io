@@ -283,6 +283,8 @@ document.getElementById("themeBtn").addEventListener("click", () => {
   const el = document.documentElement;
   const dark = el.dataset.theme !== "dark";
   el.dataset.theme = dark ? "dark" : "";
+  document.querySelector(".ak-icon-sun").style.display = dark ? "none" : "inline-flex";
+  document.querySelector(".ak-icon-moon").style.display = dark ? "inline-flex" : "none";
   foto.src = dark ? "assets/perfil-dark.webp" : "assets/perfil-light.webp";
   const shisa = document.getElementById("shisaCelestial");
   if (shisa) shisa.src = dark ? "assets/shisa-celestial-dark.webp" : "assets/shisa-celestial.webp";
